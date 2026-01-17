@@ -1,6 +1,6 @@
 # 📈 Marketing Mix Modeling (MMM) Automation Platform
 
-An end-to-end MMM solution using **Meta’s Robyn (R)** integrated with a **Streamlit app** for data preprocessing, modeling, diagnostics, and campaign optimization. Includes secure access via **Google Authenticator** and full support for data validation, insights, and model interpretation — all through an interactive UI.
+An end-to-end MMM solution using **Meta’s Robyn (R) & Google's LightWeightMMM** integrated with a **Streamlit app** for data preprocessing, modeling, diagnostics, and campaign optimization. Includes secure access via **Google Authenticator** and full support for data validation, insights, and model interpretation — all through an interactive UI.
 
 ---
 
@@ -9,6 +9,9 @@ An end-to-end MMM solution using **Meta’s Robyn (R)** integrated with a **Stre
 - 🧠 **Automated Robyn MMM Modeling**  
   - Supports hyperparameter tuning, calibration, and budget allocation
   - Integrates directly with Robyn R scripts triggered via Python
+
+  - 🧠 **Automated LightWeight MMM Modeling**  
+  - Integrates directly with Python
 
 - 🖥️ **Streamlit Frontend with Google Authenticator**  
   - Secure login and access control
@@ -20,6 +23,7 @@ An end-to-end MMM solution using **Meta’s Robyn (R)** integrated with a **Stre
   - **Outlier Detection**: Visual flagging, filtering, and adjustment
   - **Pivot Transformation**: Weekly, monthly, or daily grouping
   - **Insight Generation**: Summary stats and visual exploration
+  - **History**: Save User related history
 
 - 📊 **Interactive Visualizations & Diagnostics**  
   - Media spend vs conversions
@@ -41,9 +45,9 @@ An end-to-end MMM solution using **Meta’s Robyn (R)** integrated with a **Stre
 │   │   ├── Data_Insights.py           # Data summary/EDA
 │   │   └── App.py          # Pivoting and formatting
 │   │   └── Visualizations.py          # Analyze the trends
-├── robyn/
+├── robyn or LightWeight/
 │   └── run_robyn.R                    # Robyn modeling script (invoked by Python)
-├── data/
+│   └── LightWeightMMM_UI.py           # MMM modeling script (invoked by Python)├── data/
 │   └── sample_input.csv               # Sample input format
 ├── output/
 │   ├── plots/                         # Robyn model plots
